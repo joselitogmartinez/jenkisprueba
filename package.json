@@ -1,0 +1,14 @@
+{
+  "name": "calculadora-simple",
+  "version": "1.0.0",
+  "description": "Calculadora web simple con pruebas y Jenkinsfile",
+  "main": "script.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^30.2.0",
+    "jsdom": "^22.0.0"
+  }
+}
